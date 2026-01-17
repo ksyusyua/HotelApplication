@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{layout :: head}"></head>
+<body class="d-flex flex-column min-vh-100 bg-light">
+<nav th:replace="~{layout :: navbar}"></nav>
+
+<div class="container mt-5 flex-grow-1">
+    <div class="p-5 mb-4 bg-white rounded-3 shadow glass-effect text-center">
+        <h1 class="display-4 fw-bold text-primary">Добро пожаловать в Grand Hotel</h1>
+        <p class="col-md-8 fs-4 mx-auto text-muted">Ваш комфорт — наш приоритет. Забронируйте номер своей мечты уже сегодня в системе 2026 года.</p>
+        <a class="btn btn-primary btn-lg mt-3 rounded-pill px-5" href="/rooms">Посмотреть номера</a>
+    </div>
+
+    <div class="row mt-5">
+        <div class="col-md-4 text-center">
+            <i class="fa-solid fa-bed fa-3x text-info mb-3"></i>
+            <h3>Комфорт</h3>
+            <p>Ортопедические матрасы и тишина.</p>
+        </div>
+        <div class="col-md-4 text-center">
+            <i class="fa-solid fa-wifi fa-3x text-info mb-3"></i>
+            <h3>Технологии</h3>
+            <p>Умный дом и скоростной Wi-Fi.</p>
+        </div>
+        <div class="col-md-4 text-center">
+            <i class="fa-solid fa-utensils fa-3x text-info mb-3"></i>
+            <h3>Сервис</h3>
+            <p>Ресторан 24/7 и доставка в номер.</p>
+        </div>
+    </div>
+</div>
+
+<footer th:replace="~{layout :: footer}"></footer>
+</body>
+</html>

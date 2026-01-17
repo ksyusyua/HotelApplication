@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{layout :: head}"></head>
+<body class="bg-light d-flex flex-column min-vh-100">
+<nav th:replace="~{layout :: navbar}"></nav>
+<div class="container mt-5 flex-grow-1">
+    <div class="card shadow border-0 p-4">
+        <h2 class="text-primary mb-4">Об авторе</h2>
+        <div class="row">
+            <div class="col-md-8">
+                <ul class="list-group list-group-flush">
+                    <li class="list-group-item"><strong>ФИО:</strong> Ромахова Ксения Сергеевна</li>
+                    <li class="list-group-item"><strong>Группа:</strong> Дпи23-2</li>
+                    <li class="list-group-item"><strong>Учебное заведение:</strong> Финансовый университет
+                        при Правительстве Российской Федерации</li>
+                    <li class="list-group-item"><strong>Email:</strong> 237341@edu.fa.ru</li>
+                    <li class="list-group-item">
+                        <strong>Использованные технологии:</strong>
+                        Java 17, Spring Boot 3, Hibernate, PostgreSQL, Thymeleaf, Bootstrap 5.
+                    </li>
+                    <li class="list-group-item"><strong>Дата начала разработки:</strong> 10.10.2025</li>
+                    <li class="list-group-item"><strong>Дата завершения:</strong> 15.12.2025</li>
+                </ul>
+            </div>
+            <div class="col-md-4 d-flex align-items-center justify-content-center bg-light rounded">
+                <i class="fa-solid fa-user-graduate fa-5x text-secondary"></i>
+            </div>
+        </div>
+    </div>
+</div>
+<footer th:replace="~{layout :: footer}"></footer>
+</body>
+</html>
